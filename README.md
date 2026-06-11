@@ -14,8 +14,7 @@
   <img src="https://img.shields.io/badge/Databases-A8DADC?style=for-the-badge&logo=mysql&logoColor=1D3557">
   <img src="https://img.shields.io/badge/AI-457B9D?style=for-the-badge&logo=tensorflow&logoColor=E0FFFF">
   <img src="https://img.shields.io/badge/Focus-Financial%20Data%20Engineering-1D3557?style=for-the-badge&logo=postgresql&logoColor=A8DADC">
-  <img src="https://img.shields.io/badge/Focus-Risk%20&%20Trading%20Systems-2A6F97?style=for-the-badge&logo=ibm&logoColor=E0FFFF">
-  <img src="https://img.shields.io/badge/Focus-Algorithmic%20Tools-A8DADC?style=for-the-badge&logo=tensorflow&logoColor=1D3557">
+ 
 </p>
 
 
