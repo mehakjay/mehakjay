@@ -28,6 +28,7 @@ Hi, I'm Mehak. I'm a third-year Computer Science student at The University of Te
 - CS 4365 Artificial Intelligence
 - CS 4390 Computer Networks
 - CS 4376 Object-Oriented Design
+- CS 4347 Database Systems
 
 ## Skills
 
