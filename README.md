@@ -1,4 +1,4 @@
-![Mehak Jay](https://capsule-render.vercel.app/api?type=waving&color=2E3444&height=200&section=header&text=Mehak%20Jay&fontSize=72&fontColor=EFE7D6&desc=Computer%20Science%20%C2%B7%20UT%20Dallas&descSize=20&descColor=D6455B&fontAlignY=35&descAlignY=62&animation=fadeIn)
+![Mehak Jay](banner.png)
 
 <p align="center">
   <img src="https://img.shields.io/badge/Open_to-Summer_2027_Internships-A6192E?style=flat-square" alt="Open to Summer 2027 internships">
@@ -11,6 +11,22 @@
 <p align="center">
   Currently: Data Structures &amp; Algorithms (CS 3345) · Systems Programming in C / UNIX (CS 3377)
 </p>
+
+## About Me
+
+Hi, I'm Mehak. I'm a third-year Computer Science student at The University of Texas at Dallas, building a strong foundation in Java and software design. I'm looking for a Summer 2027 software engineering internship where I can contribute and keep learning.
+
+- B.S. Computer Science, UT Dallas
+- Currently building a Java E-commerce Application with PostgreSQL
+
+## Spring 2027 Coursework
+
+- CS 4376, Mon/Wed 2:30-3:45 PM
+- CS 4390, Tue/Thu 2:30-3:45 PM
+- CS 4347, Mon/Wed 4:00-5:15 PM
+- PHIL 1306, Tue/Thu 4:00-5:15 PM
+- CS 4337, Mon/Wed 5:30-6:45 PM
+- CS 4365, Tue/Thu 5:30-6:45 PM
 
 ## Skills
 
@@ -25,9 +41,9 @@
 
 ## Projects
 
-- **E-commerce Application** — Java application backed by a PostgreSQL database. In progress.
-- **FireLine** — Wildfire-safety app built with React Native, Expo, and TypeScript (team project). [Live site](https://darthdextroy.github.io/FireLine/) · [Repository](https://github.com/darthdextroy/FireLine)
-- **Java Projects** — Small Java projects building core programming fluency. In progress.
+- **E-commerce Application:** a Java application backed by a PostgreSQL database. In progress.
+- **FireLine:** a wildfire-safety app built with React Native, Expo, and TypeScript (team project). [Live site](https://darthdextroy.github.io/FireLine/) · [Repository](https://github.com/darthdextroy/FireLine)
+- **Java Projects:** small Java projects building core programming fluency. In progress.
 
 ## Connect
 
