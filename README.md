@@ -12,6 +12,10 @@
   Currently: Data Structures &amp; Algorithms (CS 3345) · Systems Programming in C / UNIX (CS 3377)
 </p>
 
+<p align="center">
+  I build my projects in Java and JavaScript.
+</p>
+
 ## About Me
 
 Hi, I'm Mehak. I'm a third-year Computer Science student at The University of Texas at Dallas, building a strong foundation in Java and software design. I'm looking for a Summer 2027 software engineering internship where I can contribute and keep learning.
@@ -40,9 +44,8 @@ Hi, I'm Mehak. I'm a third-year Computer Science student at The University of Te
 
 - **E-commerce Application:** a Java application backed by a PostgreSQL database. In progress.
 - **FireLine:** a wildfire-safety app built with React Native, Expo, and TypeScript (team project). [Live site](https://darthdextroy.github.io/FireLine/) · [Repository](https://github.com/darthdextroy/FireLine)
-- **Java Projects:** small Java projects building core programming fluency. In progress.
 - **Gambling Game:** a game of chance. Planned.
-- **Pente:** the classic strategy board game. Planned.
+- **Pente:** a strategy game. Planned.
 
 ## Connect
 
