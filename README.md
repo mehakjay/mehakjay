@@ -45,7 +45,7 @@ Hi, I'm Mehak. I'm a third-year Computer Science student at The University of Te
 - **E-commerce Application:** a Java application backed by a PostgreSQL database. In progress.
 - **FireLine:** a wildfire-safety app built with React Native, Expo, and TypeScript (team project). [Live site](https://darthdextroy.github.io/FireLine/) · [Repository](https://github.com/darthdextroy/FireLine)
 - **Gambling Game:** a game of chance. Planned.
-- **Pente:** a strategy game. Planned.
+- **Jaggu:** a Pente strategy game. Planned.
 
 ## Connect
 
