@@ -21,12 +21,9 @@ Hi, I'm Mehak. I'm a third-year Computer Science student at The University of Te
 
 ## Spring 2027 Coursework
 
-- CS 4376, Mon/Wed 2:30-3:45 PM
-- CS 4390, Tue/Thu 2:30-3:45 PM
-- CS 4347, Mon/Wed 4:00-5:15 PM
-- PHIL 1306, Tue/Thu 4:00-5:15 PM
-- CS 4337, Mon/Wed 5:30-6:45 PM
-- CS 4365, Tue/Thu 5:30-6:45 PM
+- CS 4365 Artificial Intelligence
+- CS 4390 Computer Networks
+- CS 4376 Object-Oriented Design
 
 ## Skills
 
