@@ -46,7 +46,7 @@ Hi, I'm Mehak. I'm a third-year Computer Science student at The University of Te
 - **FireLine:** a wildfire-safety app built with React Native, Expo, and TypeScript (team project). [Live site](https://darthdextroy.github.io/FireLine/) · [Repository](https://github.com/darthdextroy/FireLine)
 - **Pente:** a strategy game. Planned.
 
-## Gambling Games
+### Gambling Games
 
 - **Ganjifa (variant):** a traditional Indian card game. Planned.
 - **28 (Irupathiyettu):** a trick-taking card game. Planned.
