@@ -49,7 +49,7 @@ Hi, I'm Mehak. I'm a third-year Computer Science student at The University of Te
 
 ### Gambling Games
 
-- **Ganjifa (variant):** traditional Indian card game. Planned.
+- **Ganjifa (variant):** card game. Planned.
 
 
 ## Connect
