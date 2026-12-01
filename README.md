@@ -50,7 +50,7 @@ Hi, I'm Mehak. I'm a third-year Computer Science student at The University of Te
 ### Gambling Games
 
 - **Ganjifa (variant):** a traditional Indian card game. Planned.
-- **28 (Irupathiyettu):** a trick-taking card game. Planned.
+
 
 ## Connect
 
