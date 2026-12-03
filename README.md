@@ -1,7 +1,6 @@
 <h1 align="center"><span style="color:#2E3444">Mehak Jay</span></h1>
 <p align="center"><span style="color:#2E3444">CS at UT Dallas</span></p>
 <p align="center">
-  <img src="https://img.shields.io/badge/Open_to-Summer_2027_Internships-A6192E?style=flat-square" alt="Open to Summer 2027 internships">
 </p>
 
 <p align="center">
