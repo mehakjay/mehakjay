@@ -11,12 +11,6 @@
   I build my projects in Java and JavaScript.
 </p>
 
-## About Me
-
-Hi, I'm Mehak. I'm a third-year Computer Science student at The University of Texas at Dallas, building a strong foundation in Java and software design. I'm looking for a Summer 2027 software engineering internship where I can contribute and keep learning.
-
-- B.S. Computer Science, UT Dallas
-- Currently building a Java E-commerce Application with PostgreSQL
 
 ## Courses
 
@@ -40,9 +34,9 @@ Hi, I'm Mehak. I'm a third-year Computer Science student at The University of Te
 
 ## Projects
 
-- **E-commerce Application:** Java application backed by a PostgreSQL database. In progress.
-- **Pente:** strategy game. In Progress.
-- **Ganjifa (variant):** card game. Planned.
+- **E-commerce Application:** Java application backed by a PostgreSQL database.
+- **Pente:** strategy game.
+- **Ganjifa (variant):** card game.
 
 
 ## Connect
