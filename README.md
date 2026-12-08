@@ -43,7 +43,6 @@ Hi, I'm Mehak. I'm a third-year Computer Science student at The University of Te
 ## Projects
 
 - **E-commerce Application:** Java application backed by a PostgreSQL database. In progress.
-- **FireLine:** wildfire-safety app built with React Native, Expo, and TypeScript (team project). [Live site](https://darthdextroy.github.io/FireLine/)
 - **Pente:** strategy game. In Progress.
 - **Ganjifa (variant):** card game. Planned.
 
