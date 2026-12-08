@@ -8,10 +8,6 @@
 </p>
 
 <p align="center">
-  Currently: Data Structures &amp; Algorithms (CS 3345) · Systems Programming in C / UNIX (CS 3377)
-</p>
-
-<p align="center">
   I build my projects in Java and JavaScript.
 </p>
 
@@ -22,8 +18,10 @@ Hi, I'm Mehak. I'm a third-year Computer Science student at The University of Te
 - B.S. Computer Science, UT Dallas
 - Currently building a Java E-commerce Application with PostgreSQL
 
-## Spring 2027 Coursework
+## Courses
 
+- CS 3345 Data Structures & Algorithms
+- CS 3377 Systems Programming in C / UNIX
 - CS 4365 Artificial Intelligence
 - CS 4390 Computer Networks
 - CS 4376 Object-Oriented Design
