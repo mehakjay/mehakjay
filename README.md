@@ -24,9 +24,16 @@
 ## Skills
 
 ![Java](https://img.shields.io/badge/Java-A6192E?style=flat-square&logo=openjdk&logoColor=EFE7D6)
+![JavaScript](https://img.shields.io/badge/JavaScript-2E3444?style=flat-square&logo=javascript&logoColor=EFE7D6)
 ![Data Structures & Algorithms](https://img.shields.io/badge/Data_Structures_%26_Algorithms-2E3444?style=flat-square)
 ![Object-Oriented Programming](https://img.shields.io/badge/Object--Oriented_Programming-2E3444?style=flat-square)
 ![C](https://img.shields.io/badge/C-2E3444?style=flat-square&logo=c&logoColor=EFE7D6)
+![UNIX/Linux](https://img.shields.io/badge/UNIX%2FLinux-2E3444?style=flat-square&logo=linux&logoColor=EFE7D6)
+![Git](https://img.shields.io/badge/Git-2E3444?style=flat-square&logo=git&logoColor=EFE7D6)
+![GitHub](https://img.shields.io/badge/GitHub-2E3444?style=flat-square&logo=github&logoColor=EFE7D6)
+![HTML](https://img.shields.io/badge/HTML-2E3444?style=flat-square&logo=html5&logoColor=EFE7D6)
+![CSS](https://img.shields.io/badge/CSS-2E3444?style=flat-square&logo=css3&logoColor=EFE7D6)
+![Software Engineering](https://img.shields.io/badge/Software_Engineering-2E3444?style=flat-square)
 ![Computer Architecture](https://img.shields.io/badge/Computer_Architecture-2E3444?style=flat-square&logo=microchip&logoColor=EFE7D6)
 ![Networking](https://img.shields.io/badge/Networking-2E3444?style=flat-square&logo=cisco&logoColor=EFE7D6)
 ![SQL / PostgreSQL](https://img.shields.io/badge/SQL_%2F_PostgreSQL-2E3444?style=flat-square&logo=postgresql&logoColor=EFE7D6)
