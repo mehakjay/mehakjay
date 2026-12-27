@@ -30,7 +30,6 @@ My three player JavaFX card game with me and my dog Jaggu as the main characters
 ## Currently building
 
 - **Pente:** a Java strategy game I am finishing in the console first, then rebuilding in JavaFX.
-- **E-commerce backend:** starting in January, a Java application where I will build the store logic first, then connect it to PostgreSQL and learn SQL properly as I go.
 
 ## Connect
 
