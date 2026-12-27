@@ -21,7 +21,6 @@ My three player JavaFX card game with me and my dog Jaggu as the main characters
 
 <p align="center">
   <a href="https://github.com/mehakjay/ganjifa">
-    <img src="https://raw.githubusercontent.com/mehakjay/ganjifa/master/docs/screenshots/character-select.png" alt="Ganjifa character select screen" width="520">
   </a>
 </p>
 
