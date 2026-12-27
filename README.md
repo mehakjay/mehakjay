@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  I build my projects in Java and JavaScript.
+  I build my projects in Java.
 </p>
 
 
