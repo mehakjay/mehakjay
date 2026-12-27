@@ -19,8 +19,12 @@ I am a third year Computer Science student at UT Dallas and I mostly build in Ja
 
 My three player JavaFX card game with me and my dog Jaggu as the main characters and Anonymous as the third player. It has 96 cards, 8 suits, normal and reversed suit rules, bots, legal move checks, and the hukm rule. I am still developing my own variation of it called Court of Roses.
 
+[View the Ganjifa repo](https://github.com/mehakjay/ganjifa)
+
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mehakjay/ganjifa/master/docs/screenshots/character-select.png" alt="Ganjifa character select screen" width="760">
+  <a href="https://github.com/mehakjay/ganjifa">
+    <img src="https://raw.githubusercontent.com/mehakjay/ganjifa/master/docs/screenshots/character-select.png" alt="Ganjifa character select screen" width="760">
+  </a>
 </p>
 
 ## Currently building
