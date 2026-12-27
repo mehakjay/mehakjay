@@ -19,7 +19,6 @@ I'm a third year Computer Science student at UT Dallas, and my primary focus is 
 
 My three player JavaFX card game with me and my dog Jaggu as the main characters and Anonymous as the third player. It has 96 cards, 8 suits, normal and reversed suit rules, bots, legal move checks, and the hukm rule. I am still developing my own variation of it called Court of Roses.
 
-
 <p align="center">
   <a href="https://github.com/mehakjay/ganjifa">
     <img src="https://raw.githubusercontent.com/mehakjay/ganjifa/master/docs/screenshots/character-select.png" alt="Ganjifa character select screen" width="520">
@@ -28,7 +27,7 @@ My three player JavaFX card game with me and my dog Jaggu as the main characters
 
 ## Currently building
 
-- **Pente:** a Java strategy game I am finishing in the console first, then rebuilding in JavaFX.
+- **Pente:** a Java console strategy game focused on board logic, captures, and game state.
 
 ## Connect
 
