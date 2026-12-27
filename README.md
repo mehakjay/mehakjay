@@ -1,7 +1,7 @@
 <h1 align="center"><span style="color:#2E3444">Mehak Jay</span></h1>
 <p align="center"><span style="color:#2E3444">CS at UT Dallas</span></p>
 
-I am a third year Computer Science student at UT Dallas and I mostly build in Java. I like making projects that feel personal instead of copying the same tutorial apps everyone else has. Right now I am getting stronger at Java, data structures, and problem solving, and I am building toward a Summer 2027 software engineering internship. I am still learning a lot, but I would rather show real work I finished and can explain than list a bunch of stuff I have only touched once.
+I am a third year Computer Science student at UT Dallas, and I mostly build in Java. I really enjoy game theory, especially how a few simple rules can completely change the choices people make. Some of my project ideas come from games I have played since I was a kid, and I like rebuilding them in code to understand how the rules, turns, and winning conditions work underneath. That is what I am doing with Ganjifa and Pente right now. I am interested in how people and systems make decisions when rules and incentives change, and I am looking for a Summer 2027 software engineering internship where I can keep learning by building real things with a strong team.
 
 ![Java](https://img.shields.io/badge/Java-A6192E?style=flat-square&logo=openjdk&logoColor=EFE7D6)
 ![JavaFX](https://img.shields.io/badge/JavaFX-2E3444?style=flat-square&logo=openjdk&logoColor=EFE7D6)
@@ -23,7 +23,7 @@ My three player JavaFX card game with me and my dog Jaggu as the main characters
 
 <p align="center">
   <a href="https://github.com/mehakjay/ganjifa">
-    <img src="https://raw.githubusercontent.com/mehakjay/ganjifa/master/docs/screenshots/character-select.png" alt="Ganjifa character select screen" width="760">
+    <img src="https://raw.githubusercontent.com/mehakjay/ganjifa/master/docs/screenshots/character-select.png" alt="Ganjifa character select screen" width="520">
   </a>
 </p>
 
