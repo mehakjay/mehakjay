@@ -1,7 +1,7 @@
 <h1 align="center"><span style="color:#2E3444">Mehak Jay</span></h1>
 <p align="center"><span style="color:#2E3444">CS at UT Dallas</span></p>
 
-I'm a third year Computer Science student at UT Dallas, and I mostly build in Java. A lot of what I build starts with games I've played since I was a kid. I enjoy taking something familiar and turning it into a system with rules, turns, choices, and consequences that actually work in code. Game theory is something I'm passionate about, and I would honestly call it one of my strengths. I'm good at seeing how people respond when the rules change, where strategy starts to form, and how one small design choice can push behavior in a completely different direction. That's the kind of thinking I want to bring to the company I join, especially on products where people are making decisions, learning a system, competing, or figuring out the best move. I'm looking for a Summer 2027 software engineering internship where I can keep learning by building real things with a strong team.
+I'm a third year Computer Science student at UT Dallas. I mainly work in Java, and my skills include data structures and algorithms, object-oriented programming, JavaFX, Maven, C, UNIX/Linux, and Git. My projects are a little unique because some of them are inspired by games I've played growing up, which I now build and redesign in code. I'm looking for a Summer 2027 software engineering internship.
 
 ![Java](https://img.shields.io/badge/Java-A6192E?style=flat-square&logo=openjdk&logoColor=EFE7D6)
 ![JavaFX](https://img.shields.io/badge/JavaFX-2E3444?style=flat-square&logo=openjdk&logoColor=EFE7D6)
