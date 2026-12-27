@@ -1,7 +1,7 @@
 <h1 align="center"><span style="color:#2E3444">Mehak Jay</span></h1>
 <p align="center"><span style="color:#2E3444">CS at UT Dallas</span></p>
 
-I am a third year Computer Science student at UT Dallas, and I mostly build in Java. I really enjoy game theory, especially how a few simple rules can completely change the choices people make. Some of my project ideas come from games I have played since I was a kid, and I like rebuilding them in code to understand how the rules, turns, and winning conditions work underneath. That is what I am doing with Ganjifa and Pente right now. I am interested in how people and systems make decisions when rules and incentives change, and I am looking for a Summer 2027 software engineering internship where I can keep learning by building real things with a strong team.
+I'm a third year Computer Science student at UT Dallas, and I mostly build in Java. I really enjoy game theory. I like how rules and incentives shape the choices people make, and how changing one small rule can change what everyone does next. Some of the games I'm building are ones I've known since I was a kid. It's fun taking something I used to just play and figuring out how to make the computer understand it. Ganjifa and Pente both started that way for me. I'm looking for a Summer 2027 software engineering internship where I can keep learning by building real things with a strong team.
 
 ![Java](https://img.shields.io/badge/Java-A6192E?style=flat-square&logo=openjdk&logoColor=EFE7D6)
 ![JavaFX](https://img.shields.io/badge/JavaFX-2E3444?style=flat-square&logo=openjdk&logoColor=EFE7D6)
