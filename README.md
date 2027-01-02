@@ -1,7 +1,7 @@
 <h1 align="center"><span style="color:#2E3444">Mehak Jay</span></h1>
 <p align="center"><span style="color:#2E3444">CS at UT Dallas</span></p>
 
-I'm a third year CS student at UT Dallas who mostly works in Java and loves building logic heavy projects, some inspired by games I played growing up and now get to rebuild in code. I am always learning. Looking for a Summer 2027 software engineering internship, especially in backend development.
+I'm a third year CS student at UT Dallas who mostly works in Java and loves building logic heavy projects, some inspired by games I played growing up and now get to rebuild in code.Looking for a Summer 2027 software engineering internship, especially in backend development.
 
 ![Java](https://img.shields.io/badge/Java-A6192E?style=flat-square&logo=openjdk&logoColor=EFE7D6)
 ![Data Structures & Algorithms](https://img.shields.io/badge/Data_Structures_%26_Algorithms-2E3444?style=flat-square)
